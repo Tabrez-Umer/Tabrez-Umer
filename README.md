@@ -1,64 +1,75 @@
-# Hi, I'm Tabrez 👋
+# Tabrez 👋
 
-AI & Full Stack Developer | BSIT Student at Superior University Lahore
+AI & Full Stack Developer | BSIT Student | Building Intelligent Systems
 
 ---
 
 ## 🚀 About Me
 
-I am a BSIT student passionate about building intelligent systems that combine AI and modern web technologies.
+I am a BSIT student at Superior University Lahore, focused on building intelligent and scalable software systems.
 
-I enjoy turning ideas into real-world applications using Python, JavaScript, and AI tools.
+My main interest lies in combining Artificial Intelligence with Full Stack Development to solve real-world problems.
 
-Currently exploring:
-- Artificial Intelligence & Machine Learning
-- Full Stack Web Development
-- System Design & Scalable Applications
-- Networking Fundamentals (CCNA path)
+I also have a growing interest in Networking and system-level understanding (CCNA path).
 
 ---
 
-## 🧠 Skills
+## 🧠 Tech Stack
 
-**Programming Languages**
-- Python (Basic - Intermediate)
-- JavaScript (Basic - Intermediate)
+**Languages**
+- Python
+- JavaScript
 - C++
 - SQL
-- HTML / CSS
+- HTML
+- CSS
 
-**Technologies & Tools**
+**Core Areas**
+- Artificial Intelligence (Beginner → Intermediate)
+- Full Stack Web Development
+- Data Structures & Algorithms (Practice Phase)
+- Networking Fundamentals
+
+**Tools & Platforms**
 - Git & GitHub
 - Streamlit
-- AI APIs (Gemini / OpenAI basics)
-- Web Development Basics
+- Basic AI APIs (Gemini/OpenAI)
+- VS Code
 
 ---
 
 ## 📌 Featured Projects
 
 ### 🤖 AI Recruiter Bot (Final Year Project)
-- Resume screening system
-- AI-based candidate evaluation
-- Automated interview logic
+- AI-based resume screening system
+- Candidate evaluation logic
+- Automated recruitment workflow
 
 ### 📊 Crypto Portfolio Optimizer
-- Portfolio optimization using financial metrics
-- Python-based analysis system
-- Data-driven decision support
+- Portfolio optimization using financial models
+- Python-based analytics system
+- Risk-return evaluation
 
 ### 🎬 Movie Recommendation System
-- Content-based filtering system
-- Suggests similar movies based on user input
+- Content-based recommendation engine
+- Suggests similar movies based on user preferences
 
 ---
 
-## 🎯 Current Focus
+## 📈 Current Focus
 
-- Improving Full Stack Development skills
 - Strengthening AI/ML fundamentals
-- Learning Networking (CCNA path)
-- Building real-world deployable projects
+- Building production-ready full stack applications
+- Learning Networking (CCNA track)
+- Improving system design thinking
+
+---
+
+## 🎯 Goals
+
+- Internship in Software / AI Engineering
+- Build deployable real-world AI applications
+- Become strong in system design + backend architecture
 
 ---
 
@@ -69,4 +80,6 @@ Currently exploring:
 
 ---
 
-⭐ "Learning by building real systems, not just theory."
+## 💡 Philosophy
+
+> "I focus on building systems, not just learning tools."
